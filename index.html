@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <form>
+      <h1 class="hlw">Create Account</h1>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <label for="country">Country</label>
+      <select id="country" required>
+        <option value="">--Choose your country--</option>
+        <option value="bangladesh">Bangladesh</option>
+        <option value="canada">Canada</option>
+        <option value="usa">Uganda</option>
+        <option value="usa">USA</option>
+      </select>
+
+      <label>Skills:</label>
+      <div class="skills">
+        <label><input type="radio" name="skill" value="html" required> HTML</label>
+        <label><input type="radio" name="skill" value="css" required> CSS</label>
+      </div>
+
+      <input type="submit" value="Register" class="btn">
+      <p>Already have an account? <a href="login.html">Login</a></p>
+      <h6 class="hi">@design by mohaiminul islam</h6>
+    </form>
+  </div>
+</body>
+</html>
